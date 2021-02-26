@@ -1,5 +1,5 @@
 
-[CLICK HERE FOR FULL PROPER REPORT](https://github.com/ANKITSINGH2024/website-development.git)
+[CLICK HERE FOR FULL PROPER REPORT](https://drive.google.com/file/d/1jNVZ0X2Ad2FD2cY9XYCdQfY4_SYO4zxX/view?usp=sharing)
 
 
 **# INTRODUCTION FOR THE PROJECT**
